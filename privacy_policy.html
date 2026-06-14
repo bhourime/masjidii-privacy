@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — Masjidii</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --vert:   #1B4332;
+      --or:     #BCA37F;
+      --fond:   #F7F9F7;
+      --texte:  #1a1a1a;
+      --gris:   #555;
+      --bordure:#d4e6da;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--fond);
+      color: var(--texte);
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+
+    header {
+      background: var(--vert);
+      color: #fff;
+      text-align: center;
+      padding: 48px 24px 40px;
+      margin: 0 -16px 40px;
+    }
+
+    header .logo {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    header .subtitle {
+      color: var(--or);
+      font-size: 0.95rem;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    header .date {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      opacity: 0.65;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: var(--vert);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--bordure);
+    }
+
+    h2::before {
+      content: attr(data-num) " ";
+      color: var(--or);
+    }
+
+    p { margin-bottom: 12px; color: var(--gris); }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      color: var(--gris);
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    .badge {
+      display: inline-block;
+      background: #d8f3dc;
+      color: var(--vert);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--bordure);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-weight: 700;
+      color: var(--vert);
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .card p { margin-bottom: 0; font-size: 0.9rem; }
+
+    .highlight {
+      background: #fff8ee;
+      border-left: 4px solid var(--or);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: var(--gris);
+      font-size: 0.9rem;
+    }
+
+    .contact-box {
+      background: var(--vert);
+      color: #fff;
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 16px;
+    }
+
+    .contact-box a {
+      color: var(--or);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 0.78rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Masjidii</div>
+  <div class="subtitle">Mosquée d'Aubagne</div>
+  <div class="date">Politique de confidentialité · Dernière mise à jour : 15 juin 2026</div>
+</header>
+
+<div class="container">
+
+  <p>
+    Masjidii est une application mobile proposée par la Mosquée d'Aubagne. Cette politique explique
+    quelles données sont utilisées, pourquoi, et comment elles sont protégées. Elle s'applique
+    aux applications iOS et Android.
+  </p>
+
+  <!-- 1 -->
+  <h2 data-num="1.">Résumé</h2>
+
+  <div class="highlight">
+    Masjidii ne collecte aucune donnée personnelle identifiable sur ses utilisateurs. Il n'y a pas
+    de compte à créer, pas de publicité, pas d'analyse comportementale et aucun partage de données
+    avec des tiers à des fins commerciales.
+  </div>
+
+  <!-- 2 -->
+  <h2 data-num="2.">Autorisations et données utilisées</h2>
+
+  <div class="card">
+    <div class="card-title">Géolocalisation <span class="badge">Uniquement pendant l'utilisation</span></div>
+    <p>
+      Utilisée exclusivement pour calculer la direction de la Qibla (boussole). La position de
+      l'appareil est traitée localement et n'est jamais transmise à un serveur. L'application ne
+      demande l'accès à la localisation qu'au moment où l'onglet Qibla est ouvert.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Notifications push <span class="badge">Optionnel</span></div>
+    <p>
+      L'application s'inscrit au sujet (topic) <em>annonces</em> sur Firebase Cloud Messaging
+      (Google) afin de recevoir les annonces et événements de la mosquée. Un identifiant de
+      périphérique (FCM token) est généré par Google et utilisé pour l'acheminement des
+      notifications. Cet identifiant est anonyme et ne contient aucune information personnelle.
+      Vous pouvez désactiver les notifications à tout moment depuis les réglages de votre appareil.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Appareil photo et galerie photos <span class="badge">Administrateurs uniquement</span></div>
+    <p>
+      L'accès à l'appareil photo et à la galerie est réservé aux administrateurs de la mosquée
+      pour publier des images liées aux annonces et événements. Les photos sélectionnées sont
+      téléversées sur Firebase Storage (Google) et peuvent être visibles dans l'application.
+      Les utilisateurs ordinaires n'ont pas accès à cette fonctionnalité.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Cache local des horaires de prière</div>
+    <p>
+      Les horaires de prière récupérés depuis l'API aladhan.com sont stockés temporairement
+      sur votre appareil (SharedPreferences) pour un fonctionnement hors ligne. Ce cache est
+      limité aux données horaires du jour en cours et ne contient aucune donnée personnelle.
+    </p>
+  </div>
+
+  <!-- 3 -->
+  <h2 data-num="3.">Services tiers</h2>
+
+  <p>L'application utilise les services suivants :</p>
+
+  <div class="card">
+    <div class="card-title">Google Firebase (Google LLC)</div>
+    <p>
+      Firestore (base de données pour les annonces, événements et horaires d'iqama),
+      Firebase Authentication (connexion administrateur uniquement),
+      Firebase Storage (hébergement d'images),
+      Firebase Cloud Messaging (notifications push).
+      Ces services sont soumis à la
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+        politique de confidentialité de Google
+      </a>.
+      Firebase est certifié conforme au RGPD.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">API aladhan.com</div>
+    <p>
+      Utilisée pour calculer les horaires de prière selon la méthode OIDF France.
+      La requête transmise ne contient que la ville (<em>Aubagne</em>) et le pays
+      (<em>France</em>) — aucune donnée personnelle n'est envoyée à ce service.
+    </p>
+  </div>
+
+  <p>L'application n'intègre <strong>aucun réseau publicitaire</strong>, aucun outil d'analyse
+  comportementale (Google Analytics, Mixpanel, etc.) et ne partage aucune donnée avec des tiers
+  à des fins commerciales.</p>
+
+  <!-- 4 -->
+  <h2 data-num="4.">Données relatives aux administrateurs</h2>
+
+  <p>
+    Les personnes disposant d'un accès administrateur s'identifient via Firebase Authentication
+    (adresse e-mail + mot de passe). L'adresse e-mail de connexion est enregistrée dans
+    l'historique des notifications Firestore à des fins de traçabilité interne. Ces données ne
+    sont pas partagées et sont accessibles uniquement à l'administrateur de la base de données Firebase.
+  </p>
+
+  <!-- 5 -->
+  <h2 data-num="5.">Conservation des données</h2>
+
+  <ul>
+    <li>Le cache local des horaires de prière est remplacé chaque jour automatiquement.</li>
+    <li>Les annonces et événements publiés dans Firestore sont conservés jusqu'à leur suppression
+        par un administrateur.</li>
+    <li>Les images téléversées sur Firebase Storage sont conservées jusqu'à leur suppression
+        par un administrateur.</li>
+    <li>Les tokens FCM sont gérés par Google et expirés automatiquement selon les règles Firebase.</li>
+  </ul>
+
+  <!-- 6 -->
+  <h2 data-num="6.">Vos droits (RGPD)</h2>
+
+  <p>
+    Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique
+    et Libertés, vous disposez des droits suivants :
+  </p>
+
+  <ul>
+    <li><strong>Droit d'accès</strong> — obtenir une copie des données vous concernant.</li>
+    <li><strong>Droit de rectification</strong> — faire corriger des données inexactes.</li>
+    <li><strong>Droit à l'effacement</strong> — demander la suppression de vos données.</li>
+    <li><strong>Droit d'opposition</strong> — vous opposer à un traitement.</li>
+    <li><strong>Droit à la portabilité</strong> — recevoir vos données dans un format lisible.</li>
+  </ul>
+
+  <p>
+    Étant donné que l'application ne collecte aucune donnée personnelle sur les utilisateurs
+    ordinaires, ces droits s'appliquent principalement aux données des administrateurs
+    (adresse e-mail de connexion).
+  </p>
+
+  <p>
+    Pour exercer ces droits ou pour toute question relative à vos données, contactez-nous à
+    l'adresse ci-dessous. Vous avez également le droit d'introduire une réclamation auprès de
+    la <abbr title="Commission Nationale de l'Informatique et des Libertés">CNIL</abbr>
+    (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).
+  </p>
+
+  <!-- 7 -->
+  <h2 data-num="7.">Sécurité</h2>
+
+  <p>
+    Toutes les communications entre l'application et Firebase ou aladhan.com sont chiffrées via
+    HTTPS/TLS. L'accès à l'interface d'administration est protégé par Firebase Authentication.
+    Nous appliquons les bonnes pratiques recommandées par Google Firebase en matière de sécurité.
+  </p>
+
+  <!-- 8 -->
+  <h2 data-num="8.">Modifications de cette politique</h2>
+
+  <p>
+    Cette politique peut être mise à jour en cas d'évolution de l'application. La date de
+    dernière modification est indiquée en haut de ce document. Nous vous encourageons à la
+    consulter périodiquement.
+  </p>
+
+  <!-- 9 -->
+  <h2 data-num="9.">Contact</h2>
+
+  <div class="contact-box">
+    <strong>Mosquée d'Aubagne — Masjidii</strong><br />
+    Pour toute question concernant cette politique de confidentialité :<br /><br />
+    <a href="mailto:imene.bhouri@icloud.com">imene.bhouri@icloud.com</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2026 Masjidii — Mosquée d'Aubagne. Tous droits réservés.
+</footer>
+
+</body>
+</html>
